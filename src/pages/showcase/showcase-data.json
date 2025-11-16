@@ -224,4 +224,27 @@
     "longDescription": "Ente's Authenticator app helps you generate and store 2 step verification (2FA) tokens on your mobile devices.\n\nFEATURES\n\nSECURE BACKUPS\nAuth provides end-to-end encrypted cloud backups so that you don't have to worry about losing your tokens. We use the same protocols Ente Photos uses to encrypt and preserve your data.\n\nMULTI DEVICE SYNC\nAuth will automatically sync the 2FA tokens you add to your account, across all your devices. Every new device you sign into will have access to these tokens.\n\nWEB ACCESS\nYou can access your 2FA tokens on any device by using https://auth.ente.io.\n\nOFFLINE MODE\nAuth generates 2FA tokens offline, so your network connectivity will not get in the way of your workflow.\n\nIMPORT AND EXPORT\nYou can add tokens to ente by one of the following methods:\n- Scanning a QR code\n- Manually entering (copy-pasting) a 2FA secret\n- Bulk importing from a file that contains a list of codes in the following format:\n\notpauth://totp/provider.com:you@email.com?secret=YOUR_SECRET\n\nThe codes maybe separated by new lines or commas.\n\nYou can also export the codes you have added to ente, to an unencrypted text file, that adheres to the above format.\n\nTERMS\nhttps://ente.io/terms",
     "usedFor": "To render web content in various sections of the app"
   }
+  {
+	"appName": "NubiFact App",
+	"insertDate": "2025-11-16T07:58:51.354Z",
+	"icon": "https://github.com/user-attachments/assets/98d9eafd-3b3c-4a43-9b19-7a5c40322d12",
+	"platforms": [
+		"mobile"
+	],
+	"shortDescription": "Invoice and POS App",
+	"screenshots": [
+		"https://github.com/user-attachments/assets/b2b32ce4-339e-4b23-a4eb-f3c72326dfeb,",
+		"https://github.com/user-attachments/assets/2cdab663-cf5d-4524-ba0a-d8402ad8bd08,",
+		"https://github.com/user-attachments/assets/207d0206-c13c-44d9-9415-b70fd9eccf2f,",
+		"https://github.com/user-attachments/assets/79b0a5d1-29b2-4ac0-b368-ed62f45a4ae7,",
+		"https://github.com/user-attachments/assets/f5aa2b68-9430-4e86-b700-49c5f53f3004,",
+		"https://github.com/user-attachments/assets/98d3d7bb-2b75-4a2f-8753-647578258429,"
+	],
+	"googlePlayStore": "https://play.google.com/store/apps/details?id=com.simtech.nubifact_app",
+	"appleAppStore": "",
+	"sourceCode": "",
+	"website": "https://nubifact.ao",
+	"longDescription": "NubiFacT is an online invoicing and POS software developed in Angola, certified by AGT, that offers a complete solution for billing control and commercial management for companies of all sizes.",
+	"usedFor": "To wrap the web application into a Mobile application"
+}
 ]
