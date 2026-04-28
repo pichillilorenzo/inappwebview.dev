@@ -223,5 +223,30 @@
     "website": "https://ente.io/",
     "longDescription": "Ente's Authenticator app helps you generate and store 2 step verification (2FA) tokens on your mobile devices.\n\nFEATURES\n\nSECURE BACKUPS\nAuth provides end-to-end encrypted cloud backups so that you don't have to worry about losing your tokens. We use the same protocols Ente Photos uses to encrypt and preserve your data.\n\nMULTI DEVICE SYNC\nAuth will automatically sync the 2FA tokens you add to your account, across all your devices. Every new device you sign into will have access to these tokens.\n\nWEB ACCESS\nYou can access your 2FA tokens on any device by using https://auth.ente.io.\n\nOFFLINE MODE\nAuth generates 2FA tokens offline, so your network connectivity will not get in the way of your workflow.\n\nIMPORT AND EXPORT\nYou can add tokens to ente by one of the following methods:\n- Scanning a QR code\n- Manually entering (copy-pasting) a 2FA secret\n- Bulk importing from a file that contains a list of codes in the following format:\n\notpauth://totp/provider.com:you@email.com?secret=YOUR_SECRET\n\nThe codes maybe separated by new lines or commas.\n\nYou can also export the codes you have added to ente, to an unencrypted text file, that adheres to the above format.\n\nTERMS\nhttps://ente.io/terms",
     "usedFor": "To render web content in various sections of the app"
+  },
+  {
+  	"appName": "Roxum",
+  	"insertDate": "2026-04-28T12:22:27.924Z",
+  	"icon": "",
+	  "platforms": [
+		"mobile"
+  	],
+  	"shortDescription": "A powerful IDE/Code editor for Android.",
+  	"screenshots": [
+  		"https://raw.githubusercontent.com/heckmon/android-arm64-shared-libraries/refs/heads/main/scrnshots/home.jpg,",
+  		"https://raw.githubusercontent.com/heckmon/android-arm64-shared-libraries/refs/heads/main/scrnshots/ag.jpg,",
+  		"https://raw.githubusercontent.com/heckmon/android-arm64-shared-libraries/refs/heads/main/scrnshots/ag_diff.jpg,",
+  		"https://raw.githubusercontent.com/heckmon/android-arm64-shared-libraries/refs/heads/main/scrnshots/rt-roxum.jpg,",
+	  	"https://raw.githubusercontent.com/heckmon/android-arm64-shared-libraries/refs/heads/main/scrnshots/git_diff.jpg,",
+  		"https://raw.githubusercontent.com/heckmon/android-arm64-shared-libraries/refs/heads/main/scrnshots/diag.jpg,",
+  		"https://raw.githubusercontent.com/heckmon/android-arm64-shared-libraries/refs/heads/main/scrnshots/accnt.jpg,",
+  		"https://raw.githubusercontent.com/heckmon/android-arm64-shared-libraries/refs/heads/main/scrnshots/explorer.jpg,"
+  	],
+  	"googlePlayStore": "https://play.google.com/store/apps/details?id=com.roxum",
+  	"appleAppStore": "",
+  	"sourceCode": "https://github.com/heckmon/roxum-ide",
+  	"website": "https://github.com/heckmon/roxum-ide",
+  	"longDescription": "Roxum is a minimal and powerful IDE/Code editor for Android with LSP, Agentic sessions, AI completion, 245+ themes, Github copilot integration, Offline compilers and interpreters that can be downloaded on demand.",
+  	"usedFor": "For html preview, react(vite app) preview and used as a headless browser instance, which acts as a web scrapper for AI agents."
   }
 ]
